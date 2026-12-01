@@ -1,4 +1,4 @@
-FROM python:3.12-alpine
+FROM python:3.15-alpine
 
 LABEL org.opencontainers.image.title="Craft Web Server" \
       org.opencontainers.image.description="Host and update Craft web apps on a local network" \
